@@ -76,7 +76,7 @@ export default function Footer() {
           <div className="md:col-span-8 space-y-6">
             <div className="reveal">
               <Image
-                src="/images/salemhamis-svg.png"
+                src="/images/bg.png"
                 alt="Salem Hamis Logo"
                 width={150}
                 height={150}
