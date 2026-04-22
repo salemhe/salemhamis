@@ -1,0 +1,17 @@
+<svg viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Monitor screen -->
+  <rect x="20" y="30" width="180" height="120" rx="8" stroke="black" stroke-width="5" fill="none"/>
+  <!-- Screen inner content lines -->
+  <rect x="36" y="46" width="148" height="88" rx="4" fill="black" opacity="0.06"/>
+  <!-- Code brackets on screen -->
+  <text x="52" y="100" font-family="monospace" font-size="38" fill="black" font-weight="700">&lt;/&gt;</text>
+  <!-- Monitor stand neck -->
+  <line x1="110" y1="150" x2="110" y2="178" stroke="black" stroke-width="5" stroke-linecap="round"/>
+  <!-- Monitor base -->
+  <line x1="76" y1="178" x2="144" y2="178" stroke="black" stroke-width="5" stroke-linecap="round"/>
+  <!-- Floating star top-right -->
+  <path d="M178 18 L181 26 L190 26 L183 31 L186 40 L178 35 L170 40 L173 31 L166 26 L175 26 Z" fill="black"/>
+  <!-- Small dot accents -->
+  <circle cx="30" cy="185" r="4" fill="black" opacity="0.3"/>
+  <circle cx="192" cy="185" r="4" fill="black" opacity="0.3"/>
+</svg>
